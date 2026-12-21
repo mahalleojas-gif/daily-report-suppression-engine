@@ -1,0 +1,20 @@
+{
+  "rules": [
+    {"id": "RULE-01", "type": "whitespace_trim", "category": "FORMATTING", "desc": "Ignore leading/trailing spaces"},
+    {"id": "RULE-02", "type": "case_insensitive", "category": "FORMATTING", "desc": "Ignore text casing diffs on code labels"},
+    {"id": "RULE-03", "type": "null_empty_equiv", "category": "FORMATTING", "desc": "Treat NULL and empty string as equivalent"},
+    {"id": "RULE-04", "type": "numeric_trailing_zero", "category": "FORMATTING", "desc": "Treat 100.00 and 100 as equal"},
+    {"id": "RULE-05", "type": "rounding_tolerance", "category": "TOLERANCE", "max_diff": "0.05", "desc": "Sub-5-paisa rounding tolerance"},
+    {"id": "RULE-06", "type": "date_iso_format", "category": "FORMATTING", "desc": "Normalize YYYY/MM/DD vs YYYY-MM-DD"},
+    {"id": "RULE-07", "type": "leading_zero_id", "category": "FORMATTING", "desc": "Normalize leading zeros on numeric IDs"},
+    {"id": "RULE-08", "type": "approved_purge", "category": "PURGE", "desc": "Exclude rows marked PURGED_APPROVED"},
+    {"id": "RULE-09", "type": "cdc_timing_lag", "category": "TIMING", "desc": "Exclude post-cutoff CDC timing deltas"},
+    {"id": "RULE-10", "type": "header_order", "category": "FORMATTING", "desc": "Compare columns by name, not position"},
+    {"id": "RULE-11", "type": "currency_symbol_strip", "category": "FORMATTING", "desc": "Normalize comma-separated monetary strings"},
+    {"id": "RULE-12", "type": "boolean_normalization", "category": "FORMATTING", "desc": "Normalize Y/N vs True/False flags"},
+    {"id": "RULE-13", "type": "sentinel_na_equiv", "category": "FORMATTING", "desc": "Treat N/A and blank as equivalent"},
+    {"id": "RULE-14", "type": "timestamp_tz_offset", "category": "TIMING", "desc": "Ignore sub-second precision on audit timestamps"},
+    {"id": "RULE-15", "type": "closed_archive_skip", "category": "PURGE", "desc": "Skip approved archived historical accounts"},
+    {"id": "RULE-16", "type": "encoding_punct", "category": "FORMATTING", "desc": "Normalize smart quotes & non-breaking spaces"}
+  ]
+}
