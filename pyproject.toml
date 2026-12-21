@@ -1,0 +1,9 @@
+[project]
+name = "daily-report-suppression-engine"
+version = "1.0.0"
+description = "Sanitized 16-rule daily financial report suppression & reconciliation proof-of-work."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
